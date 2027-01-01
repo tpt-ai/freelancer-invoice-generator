@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Freelancer Invoice Generator – Free Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="noprint">
+  <h1>Freelancer Invoice Generator <span class="tag">FREE DEMO</span></h1>
+  <a class="buy" id="buyTop" href="#" target="_blank" rel="noopener">Buy the full version</a>
+</header>
+<div class="banner noprint">Free demo: one invoice, live preview with a "Free demo" watermark. Data stays in this page only and is lost on reload; nothing is saved or uploaded.</div>
+
+<main>
+  <section class="form noprint">
+    <fieldset><legend>Your details</legend>
+      <input id="fromName" placeholder="Your name / business" maxlength="120">
+      <input id="fromEmail" placeholder="Email" maxlength="120">
+      <textarea id="fromAddr" rows="3" placeholder="Address" maxlength="400"></textarea>
+    </fieldset>
+    <fieldset><legend>Client</legend>
+      <input id="toName" placeholder="Client name / company" maxlength="120">
+      <input id="toEmail" placeholder="Client email" maxlength="120">
+      <textarea id="toAddr" rows="3" placeholder="Client address" maxlength="400"></textarea>
+    </fieldset>
+    <fieldset><legend>Invoice</legend>
+      <div class="grid">
+        <label>Invoice no.<input id="number" value="INV-001" maxlength="40"></label>
+        <label>Currency<select id="currency"></select></label>
+        <label>Date<input type="date" id="date"></label>
+        <label>Due date<input type="date" id="due"></label>
+      </div>
+      <div id="dateErr" class="err" hidden></div>
+    </fieldset>
+    <fieldset><legend>Line items</legend>
+      <div class="li head"><span>Description</span><span>Qty</span><span>Rate</span><span></span></div>
+      <div id="items"></div>
+      <button id="addItem" class="ghost">+ Add line</button>
+    </fieldset>
+    <fieldset><legend>Tax &amp; discount</legend>
+      <div class="grid">
+        <label>Tax %<input id="tax" value="0" inputmode="decimal"></label>
+        <label>Discount<input id="disc" value="0" inputmode="decimal"></label>
+        <label>Discount type<select id="discType"><option value="pct">Percent (%)</option><option value="amt">Fixed amount</option></select></label>
+      </div>
+      <div id="calcErr" class="err" hidden></div>
+    </fieldset>
+    <fieldset><legend>Notes</legend>
+      <textarea id="notes" rows="3" maxlength="600" placeholder="Payment details, thank-you note…"></textarea>
+    </fieldset>
+    <fieldset><legend>Full version</legend>
+      <div class="row">
+        <button class="locked" data-feature="Templates">🔒 Templates</button>
+        <button class="locked" data-feature="Add your logo">🔒 Add your logo</button>
+        <button class="locked" data-feature="Download PDF">🔒 Download PDF</button>
+        <button class="locked" data-feature="Invoice history">🔒 Invoice history</button>
+      </div>
+    </fieldset>
+  </section>
+
+  <section class="pv">
+    <div class="row between noprint">
+      <h2>Live preview</h2>
+      <button id="print">Print (with watermark)</button>
+    </div>
+    <div id="invoice" class="invoice">
+      <div class="wm" aria-hidden="true">Free demo</div>
+      <div class="inner">
+        <div class="top">
+          <div><div class="title">INVOICE</div><div id="pNumber" class="muted"></div></div>
+          <div class="dates"><div>Date: <b id="pDate"></b></div><div>Due: <b id="pDue"></b></div></div>
+        </div>
+        <div class="parties">
+          <div><div class="lbl">From</div><div id="pFrom" class="pre"></div></div>
+          <div><div class="lbl">Bill to</div><div id="pTo" class="pre"></div></div>
+        </div>
+        <table class="lines">
+          <thead><tr><th>Description</th><th class="r">Qty</th><th class="r">Rate</th><th class="r">Amount</th></tr></thead>
+          <tbody id="pLines"></tbody>
+        </table>
+        <div class="totals" id="pTotals"></div>
+        <div id="pNotesWrap" hidden><div class="lbl">Notes</div><div id="pNotes" class="pre"></div></div>
+        <div class="foot">Created with the free demo of Freelancer Invoice Generator</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="modal noprint" id="modal" hidden>
+  <div class="box">
+    <h3 id="mTitle"></h3>
+    <p id="mText"></p>
+    <a class="buy" id="buyModal" href="#" target="_blank" rel="noopener">Buy the full version</a>
+    <button id="mClose" class="ghost">Keep using the demo</button>
+  </div>
+</div>
+
+<footer class="noprint">Free demo: templates, logo, PDF download and invoice history are in the full version.</footer>
+<script src="app.js"></script>
+</body>
+</html>
