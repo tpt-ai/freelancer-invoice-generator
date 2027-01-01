@@ -1,15 +1,14 @@
-Freelancer Invoice Generator (Free Demo) - Evaluation Licence
+MIT OR Apache-2.0
 
-Copyright (c) 2027. All rights reserved.
+Copyright (c) 2027 TPT Solutions
 
-Permitted:
-- Viewing, running and evaluating this demo, locally or on GitHub Pages.
+This software is dual-licensed under either of:
 
-Not permitted:
-- Copying this code into your own products, or reusing, reselling, sublicensing or redistributing it.
-- Removing this licence notice.
+- MIT License (see LICENSE-MIT)
+- Apache License, Version 2.0 (see LICENSE-APACHE)
 
-The full version is licensed separately from its product page.
+at your option.
 
-The software is provided "as is", without warranty of any kind. The author is not liable for any loss arising from its use.
-(Draft text - have it reviewed before publishing.)
+Unless you explicitly state otherwise, any contribution intentionally submitted
+for inclusion in this work by you shall be dual licensed as above, without any
+additional terms or conditions.

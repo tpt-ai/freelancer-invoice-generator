@@ -28,4 +28,7 @@ These appear as locked buttons in the demo and open a "buy" popup. They are not 
 Open `index.html`, or serve the folder with any static server (for example `python -m http.server`). No build step. Works on GitHub Pages.
 
 ## Licence
-Demo provided for evaluation only. Copying the demo's code into your own products or reselling it is not permitted. The full version is licensed separately.
+
+Dual-licensed under MIT OR Apache-2.0. See [LICENSE](LICENSE), [LICENSE-MIT](LICENSE-MIT) and [LICENSE-APACHE](LICENSE-APACHE).
+
+The paid full version is sold separately on Gumroad and is not covered by this licence.
